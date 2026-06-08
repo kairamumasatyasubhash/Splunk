@@ -1,0 +1,10 @@
+2026-04-20 10:01:12 INFO user=john action=login status=success ip=192.168.1.10
+2026-04-20 10:02:45 INFO user=ram action=login status=failed ip=192.168.1.11
+2026-04-20 10:03:20 INFO user=sita action=payment status=success amount=500
+2026-04-20 10:04:55 INFO user=alex action=login status=failed ip=192.168.1.12
+2026-04-20 10:05:30 INFO user=john action=logout status=success
+2026-04-20 10:06:10 INFO user=ram action=payment status=failed amount=300
+2026-04-20 10:07:22 INFO user=sita action=login status=success ip=192.168.1.13
+2026-04-20 10:08:40 INFO user=alex action=payment status=success amount=700
+2026-04-20 10:09:15 INFO user=john action=login status=failed ip=192.168.1.14
+2026-04-20 10:10:05 INFO user=ram action=logout status=success
